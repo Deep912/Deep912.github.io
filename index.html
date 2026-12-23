@@ -99,11 +99,11 @@ ossyNMMMNyMMhsssssssssssssshmmmhssssssso
           <div class="text-gray-300">
             <p><span class="text-blue-400 font-bold">deep</span>@<span class="text-blue-400 font-bold">cloud-server</span></p>
             <p>-----------------</p>
-            <p><span class="text-blue-400 font-bold">Title</span>: Cloud & Infrastructure Engineer</p>
+            <p><span class="text-blue-400 font-bold">Title</span>: Systems & Infrastructure Engineer</p>
             <p><span class="text-blue-400 font-bold">Location</span>: Ahmedabad, Gujarat, India</p>
             <p><span class="text-blue-400 font-bold">Uptime</span>: 2 years, 3 months</p>
             <p><span class="text-blue-400 font-bold">Shell</span>: bash 5.1.16</p>
-            <p><span class="text-blue-400 font-bold">Core</span>: AWS, Linux, Docker, Ansible</p>
+            <p><span class="text-blue-400 font-bold">Core</span>: AWS, Linux, Docker, Kubernetes, Terraform</p>
             <p><span class="text-blue-400 font-bold">Status</span>: Transitioning to DevOps</p>
             <br>
             <div class="flex gap-2">
@@ -126,7 +126,7 @@ ossyNMMMNyMMhsssssssssssssshmmmhssssssso
           <span class="text-green-500 font-bold">deep@cloud-server</span>:<span class="text-blue-500 font-bold">~</span>$ <span class="text-yellow-200">cat about_me.txt</span>
         </p>
         <p class="text-gray-300 ml-4 max-w-3xl">
-          I am a Systems Engineer with over 2 years of experience architecting and managing high-availability Linux environments, AWS cloud infrastructure, and mission-critical production servers for a high-frequency fintech environment. I am actively transitioning my core system engineering expertise into DevOps, leveraging Infrastructure as Code, container orchestration, and automation to build scalable, resilient systems.
+          I look after 25+ Linux and Windows production servers at a stock brokerage, along with AWS disaster recovery, firewalls and the 'why is this slow' questions. I'm moving into Cloud and DevOps, and learning it by building things, breaking them and writing down how I fixed them.
         </p>
       </div>
 
@@ -139,7 +139,8 @@ ossyNMMMNyMMhsssssssssssssshmmmhssssssso
           <div>
             <p class="text-blue-400 font-bold">[ Cloud & Containers ]</p>
             <p>- AWS (EC2, VPC, IAM, Security Groups)</p>
-            <p>- Docker & Docker Swarm</p>
+            <p>- Docker, Docker Compose, Docker Swarm</p>
+            <p>- Kubernetes (Deployments, Services, Secrets, PVCs)</p>
             <br>
             <p class="text-blue-400 font-bold">[ Infrastructure & Automation ]</p>
             <p>- Linux (Ubuntu/RedHat)</p>
@@ -153,8 +154,22 @@ ossyNMMMNyMMhsssssssssssssshmmmhssssssso
             <p>- Wireshark, Nmap, pfSense</p>
             <br>
             <p class="text-blue-400 font-bold">[ CI/CD & Version Control ]</p>
-            <p>- Git, GitHub, REST APIs</p>
+            <p>- GitHub Actions, Git, GitHub</p>
           </div>
+        </div>
+      </div>
+
+      <!-- Projects -->
+      <div class="mb-8">
+        <p class="mb-2">
+          <span class="text-green-500 font-bold">deep@cloud-server</span>:<span class="text-blue-500 font-bold">~</span>$ <span class="text-yellow-200">ls projects/</span>
+        </p>
+        <div class="ml-4 text-gray-300">
+          <p><a href="https://github.com/Deep912/stock-price-alerts-k8s" target="_blank" class="text-blue-400 hover:underline">stock-price-alerts-k8s</a> <span class="text-gray-500"># 4-service app on Kubernetes, and the bug that broke it</span></p>
+          <p><a href="https://github.com/Deep912/aws-docker-app-infra" target="_blank" class="text-blue-400 hover:underline">aws-docker-app-infra</a> <span class="text-gray-500"># AWS web server built with Terraform</span></p>
+          <p><a href="https://github.com/Deep912/network_monitor" target="_blank" class="text-blue-400 hover:underline">network_monitor</a> <span class="text-gray-500"># watches leased lines and internet links</span></p>
+          <br>
+          <p class="text-gray-500"># Want the bug story? Run: <span class="text-yellow-200">cat crashloop.log</span></p>
         </div>
       </div>
 
@@ -169,7 +184,7 @@ ossyNMMMNyMMhsssssssssssssshmmmhssssssso
           <p>GITHUB="<a href="https://github.com/Deep912" target="_blank" class="text-blue-400 hover:underline">github.com/Deep912</a>"</p>
           <br>
           <p class="text-gray-500"># To download my full resume, run:</p>
-          <p>wget <a href="/DEEP_CHHEGALIYA_CV.pdf" class="text-blue-400 hover:underline">https://deep-chhegaliya.com/DEEP_CHHEGALIYA_CV.pdf</a></p>
+          <p>wget <a href="/DEEP_CHHEGALIYA_CV.pdf" class="text-blue-400 hover:underline">https://deep912.github.io/DEEP_CHHEGALIYA_CV.pdf</a></p>
         </div>
       </div>
 
@@ -201,9 +216,10 @@ ossyNMMMNyMMhsssssssssssssshmmmhssssssso
 
     // Virtual File System
     const fileSystem = {
-      "about_me.txt": "I am a Systems Engineer with over 2 years of experience architecting and managing high-availability Linux environments, AWS cloud infrastructure, and mission-critical production servers for a high-frequency fintech environment. I am actively transitioning my core system engineering expertise into DevOps, leveraging Infrastructure as Code, container orchestration, and automation to build scalable, resilient systems.",
-      "certs.csv": "ISSUER, CERTIFICATION_NAME\nAWS Academy, \"Data Center Technician\"\nSplunk, \"Search Expert Specialization\"\nGoogle & IBM, \"Professional Cybersecurity Certificates\"\nCisco, \"Cybersecurity Essentials\"",
-      ".env": "EMAIL=\"deepchhegaliya@gmail.com\"\nLINKEDIN=\"linkedin.com/in/deep-chhegaliya\"\nGITHUB=\"github.com/Deep912\"\nCREDLY=\"credly.com/users/deep-chhegaliya\"\nRESUME_URL=\"https://deep-chhegaliya.com/DEEP_CHHEGALIYA_CV.pdf\""
+      "about_me.txt": "I look after 25+ Linux and Windows production servers at a stock brokerage, along with AWS disaster recovery, firewalls and the 'why is this slow' questions. I'm moving into Cloud and DevOps, and learning it by building things, breaking them and writing down how I fixed them.",
+      "certs.csv": "ISSUER, CERTIFICATION_NAME\nKodeKloud, \"Kubernetes for the Absolute Beginners\"\nKodeKloud, \"Docker Swarm, Services & Stacks\"\nAWS, \"Cloud Quest: Cloud Practitioner\"\nAWS Academy, \"Data Center Technician\"\nGoogle, \"Cybersecurity Professional Certificate\"\nCisco, \"Cybersecurity Essentials, Network Defense, Networking Essentials\"",
+      "crashloop.log": "[problem] web pod in CrashLoopBackOff, other 3 pods fine\n[describe] container starts, then dies after a second\n[logs]     ValueError: invalid literal for int(): 'tcp://10.101.174.234:6379'\n[cause]    my Service is called redis, so Kubernetes added its own REDIS_PORT\n[fix]      set REDIS_PORT to 6379 in the YAML\n[lesson]   if it starts and then crashes, go straight to the logs",
+      ".env": "EMAIL=\"deepchhegaliya@gmail.com\"\nLINKEDIN=\"linkedin.com/in/deep-chhegaliya\"\nGITHUB=\"github.com/Deep912\"\nCREDLY=\"credly.com/users/deep-chhegaliya\"\nRESUME_URL=\"https://deep912.github.io/DEEP_CHHEGALIYA_CV.pdf\""
     };
 
     // Listen for Enter and Arrow Keys
@@ -260,14 +276,18 @@ ossyNMMMNyMMhsssssssssssssshmmmhssssssso
 
       switch(cmd) {
         case 'help':
-          output = `Available commands:\n  <span class="text-blue-400">ls</span>         List directory contents\n  <span class="text-blue-400">cat [file]</span> Read a file (e.g., cat about_me.txt)\n  <span class="text-blue-400">./[script]</span> Execute a script (e.g., ./fetch_skills.sh)\n  <span class="text-blue-400">neofetch</span>   Show system information\n  <span class="text-blue-400">whoami</span>     Print current user\n  <span class="text-blue-400">clear</span>      Clear the terminal screen`;
+          output = `Available commands:\n  <span class="text-blue-400">ls</span>         List directory contents\n  <span class="text-blue-400">cat [file]</span> Read a file (e.g., cat about_me.txt)\n  <span class="text-blue-400">./[script]</span> Execute a script (e.g., ./fetch_skills.sh)\n  <span class="text-blue-400">neofetch</span>   Show system information\n  <span class="text-blue-400">kubectl get pods</span>  See what I am running\n  <span class="text-blue-400">whoami</span>     Print current user\n  <span class="text-blue-400">clear</span>      Clear the terminal screen`;
           break;
         
         case 'ls':
+          if (/^projects\/?$/.test(args[1] || '')) {
+            output = `<a href="https://github.com/Deep912/stock-price-alerts-k8s" target="_blank" class="text-blue-400 hover:underline">stock-price-alerts-k8s</a> <span class="text-gray-500"># 4-service app on Kubernetes, and the bug that broke it</span>\n<a href="https://github.com/Deep912/aws-docker-app-infra" target="_blank" class="text-blue-400 hover:underline">aws-docker-app-infra</a> <span class="text-gray-500"># AWS web server built with Terraform</span>\n<a href="https://github.com/Deep912/network_monitor" target="_blank" class="text-blue-400 hover:underline">network_monitor</a> <span class="text-gray-500"># watches leased lines and internet links</span>`;
+            break;
+          }
           if (args[1] === '-la' || args[1] === '-l') {
-            output = `total 28\ndrwxr-xr-x 5 deep root 4096 Nov 13 10:23 <span class="text-blue-400 font-bold">.</span>\ndrwxr-xr-x 8 deep root 4096 Nov 13 10:00 <span class="text-blue-400 font-bold">..</span>\n-rw-r--r-- 1 deep deep  420 Nov 13 10:15 about_me.txt\n-rw-r--r-- 1 deep deep  255 Nov 13 10:18 certs.csv\n-rwxr-xr-x 1 deep deep 1024 Nov 13 10:20 <span class="text-green-400 font-bold">fetch_skills.sh</span>\n-rw-r--r-- 1 deep deep  180 Nov 13 10:22 .env\ndrwxr-xr-x 3 deep root 4096 Oct 12 14:20 <span class="text-blue-400 font-bold">projects</span>`;
+            output = `total 28\ndrwxr-xr-x 5 deep root 4096 Nov 13 10:23 <span class="text-blue-400 font-bold">.</span>\ndrwxr-xr-x 8 deep root 4096 Nov 13 10:00 <span class="text-blue-400 font-bold">..</span>\n-rw-r--r-- 1 deep deep  420 Nov 13 10:15 about_me.txt\n-rw-r--r-- 1 deep deep  255 Nov 13 10:18 certs.csv\n-rw-r--r-- 1 deep deep  512 Dec 23 22:58 crashloop.log\n-rwxr-xr-x 1 deep deep 1024 Nov 13 10:20 <span class="text-green-400 font-bold">fetch_skills.sh</span>\n-rw-r--r-- 1 deep deep  180 Nov 13 10:22 .env\ndrwxr-xr-x 3 deep root 4096 Oct 12 14:20 <span class="text-blue-400 font-bold">projects</span>`;
           } else {
-            output = `about_me.txt  certs.csv  <span class="text-green-400 font-bold">fetch_skills.sh</span>  <span class="text-blue-400 font-bold">projects/</span>  .env`;
+            output = `about_me.txt  certs.csv  crashloop.log  <span class="text-green-400 font-bold">fetch_skills.sh</span>  <span class="text-blue-400 font-bold">projects/</span>  .env`;
           }
           break;
 
@@ -282,7 +302,15 @@ ossyNMMMNyMMhsssssssssssssshmmmhssssssso
           break;
 
         case './fetch_skills.sh':
-          output = `<span class="text-blue-400 font-bold">[ Cloud & Containers ]</span>\n- AWS (EC2, VPC, IAM, Security Groups)\n- Docker & Docker Swarm\n\n<span class="text-blue-400 font-bold">[ Infrastructure & Automation ]</span>\n- Linux (Ubuntu/RedHat)\n- Ansible Playbooks & Terraform\n- Bash & Python Scripting\n\n<span class="text-blue-400 font-bold">[ Networking & Observability ]</span>\n- TCP/IP, DNS, DHCP, VPN Pipelines\n- Splunk, System Logging, MSOC Platforms\n- Wireshark, Nmap, pfSense\n\n<span class="text-blue-400 font-bold">[ CI/CD & Version Control ]</span>\n- Git, GitHub, REST APIs`;
+          output = `<span class="text-blue-400 font-bold">[ Cloud & Containers ]</span>\n- AWS (EC2, VPC, IAM, Security Groups)\n- Docker, Docker Compose, Docker Swarm\n- Kubernetes (Deployments, Services, Secrets, PVCs)\n\n<span class="text-blue-400 font-bold">[ Infrastructure & Automation ]</span>\n- Linux (Ubuntu/RedHat)\n- Ansible Playbooks & Terraform\n- Bash & Python Scripting\n\n<span class="text-blue-400 font-bold">[ Networking & Observability ]</span>\n- TCP/IP, DNS, DHCP, VPN Pipelines\n- Splunk, System Logging, MSOC Platforms\n- Wireshark, Nmap, pfSense\n\n<span class="text-blue-400 font-bold">[ CI/CD & Version Control ]</span>\n- GitHub Actions, Git, GitHub`;
+          break;
+
+        case 'kubectl':
+          if (args.slice(1).join(' ') === 'get pods') {
+            output = `NAME                 READY   STATUS             RESTARTS\nday-job              1/1     Running            0\nstock-price-alerts   4/4     Running            6\nhomelab              1/1     Running            42\nsleep                0/1     CrashLoopBackOff   99`;
+          } else {
+            output = `Try: kubectl get pods`;
+          }
           break;
 
         case 'whoami':
@@ -325,11 +353,11 @@ ossyNMMMNyMMhsssssssssssssshmmmhssssssso
 <div>
   <p><span class="text-blue-400 font-bold">deep</span>@<span class="text-blue-400 font-bold">cloud-server</span></p>
   <p>-----------------</p>
-  <p><span class="text-blue-400 font-bold">Title</span>: Cloud & Infrastructure Engineer</p>
+  <p><span class="text-blue-400 font-bold">Title</span>: Systems & Infrastructure Engineer</p>
   <p><span class="text-blue-400 font-bold">Location</span>: Ahmedabad, Gujarat, India</p>
   <p><span class="text-blue-400 font-bold">Uptime</span>: 2 years, 3 months</p>
   <p><span class="text-blue-400 font-bold">Shell</span>: bash 5.1.16</p>
-  <p><span class="text-blue-400 font-bold">Core</span>: AWS, Linux, Docker, Ansible</p>
+  <p><span class="text-blue-400 font-bold">Core</span>: AWS, Linux, Docker, Kubernetes, Terraform</p>
   <p><span class="text-blue-400 font-bold">Status</span>: Transitioning to DevOps</p>
 </div>
 </div>`;
